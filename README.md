@@ -1,10 +1,10 @@
-﻿# Entregue o trabalho chato a um agente (v7.2)
+# Entregue o trabalho chato a um agente (v7.2)
 
-Curso aberto e gratuito do INEMA.CLUB, formato INEMA Learning v7.2, em PT, EN e ES.
+Curso aberto e gratuito do ARCKHÉ, formato INEMA Learning v7.2, em PT, EN e ES.
 
-- PT: https://inematds.github.io/trabalho-chato-ao-agente-v72/
-- EN: https://inematds.github.io/trabalho-chato-ao-agente-v72/en/
-- ES: https://inematds.github.io/trabalho-chato-ao-agente-v72/es/
+- PT: https://linnoff88-dev.github.io/arckhe-trabalho-chato-ao-agente-v72/
+- EN: https://linnoff88-dev.github.io/arckhe-trabalho-chato-ao-agente-v72/en/
+- ES: https://linnoff88-dev.github.io/arckhe-trabalho-chato-ao-agente-v72/es/
 
 Para dono de pequena empresa ou autÃ´nomo que usa ChatGPT/Claude no chat e nÃ£o programa: achar a tarefa chata da semana, escrever a ficha do agente, regras de seguranÃ§a (sÃ³ leitura, sÃ³ rascunho, login Ã© seu, dinheiro passa por vocÃª), modelo leve Ã— topo e um plano de 30 dias com diÃ¡rio de conferÃªncia. Toda prÃ¡tica tem o caminho no chat; o terminal (Claude Code ou Codex) Ã© opcional. Tudo pela assinatura, sem API paga.
 
@@ -30,8 +30,8 @@ Para dono de pequena empresa ou autÃ´nomo que usa ChatGPT/Claude no chat e nÃ
 7. ðŸ¤– TraduÃ§Ã£o: `python3 ~/.claude/skills/formato-curso-v72/scripts/traduzir.py . en es --publico "..."` (tradutor central, assinatura), glossÃ¡rio em `i18n/glossario.json`, cache em `i18n/<lang>.json`; depois `python3 i18n/localiza.py` (nomes, cidades, valores, datas e pastas do exemplo por mercado), o `traduzir.py` de novo (regrava do cache) e `python3 i18n/arquivos.py` (nomes de arquivo do conferidor); varreduras das Lessons.
 8. âš™ï¸ PortÃ£o nos 3 idiomas: `python3 gerar.py --lang en|es`, `python3 validar.py --links --lang en|es`, `conferir-tela.cjs .`.
 9. ðŸ¤– Um revisor por idioma (EN, ES).
-10. âš™ï¸ Publicar: commit (autor `inematds`) + push; GitHub Pages da raiz da `main`.
+10. âš™ï¸ Publicar: commit (autor `linnoff88-dev`) + push; GitHub Pages da raiz da `main`.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
