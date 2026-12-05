@@ -1,6 +1,6 @@
 # Entregue o trabalho chato a um agente (v7.2)
 
-Curso aberto e gratuito do ARCKHÉ, formato INEMA Learning v7.2, em PT, EN e ES.
+Curso aberto e gratuito do ARCKHÉ, formato ARCKHÉ Learning v7.2, em PT, EN e ES.
 
 - PT: https://linnoff88-dev.github.io/arckhe-trabalho-chato-ao-agente-v72/
 - EN: https://linnoff88-dev.github.io/arckhe-trabalho-chato-ao-agente-v72/en/
